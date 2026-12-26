@@ -1,0 +1,10 @@
+# Serveur MCP de capture du bureau Kali
+# Python 3.10+ recommandé.
+
+mcp>=1.2,<2          # SDK officiel MCP 1.x (fournit mcp.server.fastmcp + starlette)
+                     # NB : mcp 2.x supprime mcp.server.fastmcp -> garder < 2.
+mss>=9.0.0           # capture d'écran X11 pure Python (pas de dépendance système)
+python-dotenv>=1.0.0 # chargement optionnel du .env
+
+# Transport HTTP uniquement (inutile en stdio) :
+uvicorn>=0.30.0
